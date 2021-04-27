@@ -1,5 +1,4 @@
-Welcome to the openhtmltopdf_test wiki!
-`import com.openhtmltopdf.pdfboxout.PdfRendererBuilder;
+import com.openhtmltopdf.pdfboxout.PdfRendererBuilder;
 import com.openhtmltopdf.performance.PerformanceCaseGenerator;
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -52,4 +51,4 @@ public class srebrin {
         //  builder.useFastMode();
         builder.run();
     }
-}`
+}
